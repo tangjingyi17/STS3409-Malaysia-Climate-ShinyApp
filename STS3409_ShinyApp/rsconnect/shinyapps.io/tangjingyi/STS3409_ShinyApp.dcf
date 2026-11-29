@@ -1,0 +1,12 @@
+name: STS3409_ShinyApp
+title: STS3409_ShinyApp
+username: tangjingyi
+account: tangjingyi
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18543263
+bundleId: 12880743
+url: https://tangjingyi.shinyapps.io/STS3409_ShinyApp/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
