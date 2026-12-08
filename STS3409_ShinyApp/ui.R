@@ -1,5 +1,5 @@
 ui <- page_sidebar(
-  title = "STS3409: Interactive MLE for Malaysian Climate Indicators (1964–2014)",
+  title = "STS3409: Interactive MLE for Malaysian Climate Indicators (Kuala lumpur,1964–2014)",
   theme = bs_theme(bootswatch = "flatly"),
   
   sidebar = sidebar(
