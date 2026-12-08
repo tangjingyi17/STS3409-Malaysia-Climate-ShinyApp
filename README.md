@@ -1,6 +1,6 @@
-# STS3409-Malaysian-Climate-ShinyApp
+# STS3409-Malaysia-Climate-ShinyApp
 
-Interactive R Shiny dashboard for Maximum Likelihood Estimation (MLE) of Malaysian climate indicators (1964–2014).
+Interactive R Shiny dashboard for Maximum Likelihood Estimation (MLE) of Malaysia climate indicators (Kuala lumpur,1964–2014).
 
 ## Live Application
 * **Shiny App:** [https://tangjingyi.shinyapps.io/STS3409_ShinyApp/](https://tangjingyi.shinyapps.io/STS3409_ShinyApp/)
